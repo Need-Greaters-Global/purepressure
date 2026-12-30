@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PT_Serif, Roboto_Condensed } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { AnalyticsConsent } from "@/components/layout/AnalyticsConsent";
 import "./globals.css";
 
 const ptSerif = PT_Serif({
@@ -51,6 +52,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <AnalyticsConsent />
       </body>
     </html>
   );
